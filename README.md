@@ -2,6 +2,8 @@
 
 **两本共用同一个世界观的科幻小说 · AI 共著**
 
+**English edition:** [The Deathless Tree & Sandcastle](https://github.com/chenfengling233/the-deathless-tree)
+
 - **《朽木》**：那个“真实”的世界——科学家想让外面的人看见的数据与世界，全部是脑内模拟。大部分章节写第一层（表意识）与第四层（巴别塔）。
 - **《沙堡》**：其他可能的 IF 世界，模拟过程中曾经存在、稍纵即逝的可能性。写在最后。
 
