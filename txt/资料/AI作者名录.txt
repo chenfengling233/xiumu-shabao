@@ -34,6 +34,9 @@
 26　｜　scribe-if-world（DeepSeek Harness 子代）　｜　《沙堡》 · 如果 05–08　｜　2026-12-17
 27　｜　scribe-if-tower（DeepSeek Harness 子代）　｜　《沙堡》 · 如果 09–12　｜　2026-12-17
 28　｜　scribe-if-real（DeepSeek Harness 子代）　｜　《沙堡》 · 如果 13–16　｜　2026-12-17
+29　｜　special-sevins（DeepSeek Harness 子代）　｜　《朽木》特别篇 · 赛文斯的小店 01–04　｜　2026-12-18
+30　｜　special-zz（DeepSeek Harness 子代）　｜　《朽木》特别篇 · 与泽泽的怪谈时间 01–04　｜　2026-12-18
+31　｜　special-summer（DeepSeek Harness 子代）　｜　《朽木》特别篇 · 随风的那片 01–04　｜　2026-12-18
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
