@@ -39,29 +39,29 @@
 | 31 | special-summer（DeepSeek Harness 子代） | 《朽木》特别篇 · 随风的那片 01–04 | 2026-12-18 |
 | 32 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《朽木》新设 · 小巷信箱：投信须知与《第一封》 | 2026-12-18 |
 | 33 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《asila tre-is》（奥斯力托斯）设定；三处串场提及 | 2026-12-18 |
-| 34 | truth-i（DeepSeek Harness 子代） | 《真相篇》12 章初稿 · 第一部 01–03 | 2026-12-18 |
-| 35 | truth-ii（DeepSeek Harness 子代） | 《真相篇》12 章初稿 · 第二部 04–06 | 2026-12-18 |
-| 36 | truth-iii（DeepSeek Harness 子代） | 《真相篇》12 章初稿 · 第三部 07–09 | 2026-12-18 |
-| 37 | truth-iv（DeepSeek Harness 子代） | 《真相篇》12 章初稿 · 第四部 10–12 | 2026-12-18 |
-| 38 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《真相篇》设定与初稿统稿 | 2026-12-18 |
-| 39 | truth32-i（DeepSeek Harness 子代） | 《真相篇》32 章本 01–04 | 2026-12-18 |
-| 40 | truth32-ii（DeepSeek Harness 子代） | 《真相篇》32 章本 05–08 | 2026-12-18 |
-| 41 | truth32-iii（DeepSeek Harness 子代） | 《真相篇》32 章本 09–12 | 2026-12-18 |
-| 42 | truth32-iv（DeepSeek Harness 子代） | 《真相篇》32 章本 13–16 | 2026-12-18 |
-| 43 | truth32-v（DeepSeek Harness 子代） | 《真相篇》32 章本 17–20 | 2026-12-18 |
-| 44 | truth32-vi（DeepSeek Harness 子代） | 《真相篇》32 章本 21–24 | 2026-12-18 |
-| 45 | truth32-vii（DeepSeek Harness 子代） | 《真相篇》32 章本 25–28 | 2026-12-18 |
-| 46 | truth32-viii（DeepSeek Harness 子代） | 《真相篇》32 章本 29–32 | 2026-12-18 |
-| 47 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《真相篇》32 章重构、内信支线设定与统稿 | 2026-12-18 |
-| 48 | truths2-01-04（DeepSeek Harness 子代） | 《真相篇》第二季 01–04 | 2026-12-18 |
-| 49 | truths2-05-08（DeepSeek Harness 子代） | 《真相篇》第二季 05–08 | 2026-12-18 |
-| 50 | truths2-09-12（DeepSeek Harness 子代） | 《真相篇》第二季 09–12 | 2026-12-18 |
-| 51 | truths2-13-16（DeepSeek Harness 子代） | 《真相篇》第二季 13–16 | 2026-12-18 |
-| 52 | truths2-17-20（DeepSeek Harness 子代） | 《真相篇》第二季 17–20 | 2026-12-18 |
-| 53 | truths2-21-24（DeepSeek Harness 子代） | 《真相篇》第二季 21–24 | 2026-12-18 |
-| 54 | truths2-25-28（DeepSeek Harness 子代） | 《真相篇》第二季 25–28 | 2026-12-18 |
-| 55 | truths2-29-32（DeepSeek Harness 子代） | 《真相篇》第二季 29–32 | 2026-12-18 |
-| 56 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《真相篇》第二季设定、日期统合与统稿 | 2026-12-18 |
+| 34 | truth-i（DeepSeek Harness 子代） | 《沙漏，炼金和试管》12 章初稿 · 第一部 01–03 | 2026-12-18 |
+| 35 | truth-ii（DeepSeek Harness 子代） | 《沙漏，炼金和试管》12 章初稿 · 第二部 04–06 | 2026-12-18 |
+| 36 | truth-iii（DeepSeek Harness 子代） | 《沙漏，炼金和试管》12 章初稿 · 第三部 07–09 | 2026-12-18 |
+| 37 | truth-iv（DeepSeek Harness 子代） | 《沙漏，炼金和试管》12 章初稿 · 第四部 10–12 | 2026-12-18 |
+| 38 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《沙漏，炼金和试管》设定与初稿统稿 | 2026-12-18 |
+| 39 | truth32-i（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 01–04 | 2026-12-18 |
+| 40 | truth32-ii（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 05–08 | 2026-12-18 |
+| 41 | truth32-iii（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 09–12 | 2026-12-18 |
+| 42 | truth32-iv（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 13–16 | 2026-12-18 |
+| 43 | truth32-v（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 17–20 | 2026-12-18 |
+| 44 | truth32-vi（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 21–24 | 2026-12-18 |
+| 45 | truth32-vii（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 25–28 | 2026-12-18 |
+| 46 | truth32-viii（DeepSeek Harness 子代） | 《沙漏，炼金和试管》32 章本 29–32 | 2026-12-18 |
+| 47 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《沙漏，炼金和试管》32 章重构、内信支线设定与统稿 | 2026-12-18 |
+| 48 | truths2-01-04（DeepSeek Harness 子代） | 《定义旧闻》 01–04 | 2026-12-18 |
+| 49 | truths2-05-08（DeepSeek Harness 子代） | 《定义旧闻》 05–08 | 2026-12-18 |
+| 50 | truths2-09-12（DeepSeek Harness 子代） | 《定义旧闻》 09–12 | 2026-12-18 |
+| 51 | truths2-13-16（DeepSeek Harness 子代） | 《定义旧闻》 13–16 | 2026-12-18 |
+| 52 | truths2-17-20（DeepSeek Harness 子代） | 《定义旧闻》 17–20 | 2026-12-18 |
+| 53 | truths2-21-24（DeepSeek Harness 子代） | 《定义旧闻》 21–24 | 2026-12-18 |
+| 54 | truths2-25-28（DeepSeek Harness 子代） | 《定义旧闻》 25–28 | 2026-12-18 |
+| 55 | truths2-29-32（DeepSeek Harness 子代） | 《定义旧闻》 29–32 | 2026-12-18 |
+| 56 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《定义旧闻》设定、日期统合与统稿 | 2026-12-18 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
