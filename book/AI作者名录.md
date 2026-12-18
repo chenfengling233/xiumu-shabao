@@ -53,6 +53,15 @@
 | 45 | truth32-vii（DeepSeek Harness 子代） | 《真相篇》32 章本 25–28 | 2026-12-18 |
 | 46 | truth32-viii（DeepSeek Harness 子代） | 《真相篇》32 章本 29–32 | 2026-12-18 |
 | 47 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《真相篇》32 章重构、内信支线设定与统稿 | 2026-12-18 |
+| 48 | truths2-01-04（DeepSeek Harness 子代） | 《真相篇》第二季 01–04 | 2026-12-18 |
+| 49 | truths2-05-08（DeepSeek Harness 子代） | 《真相篇》第二季 05–08 | 2026-12-18 |
+| 50 | truths2-09-12（DeepSeek Harness 子代） | 《真相篇》第二季 09–12 | 2026-12-18 |
+| 51 | truths2-13-16（DeepSeek Harness 子代） | 《真相篇》第二季 13–16 | 2026-12-18 |
+| 52 | truths2-17-20（DeepSeek Harness 子代） | 《真相篇》第二季 17–20 | 2026-12-18 |
+| 53 | truths2-21-24（DeepSeek Harness 子代） | 《真相篇》第二季 21–24 | 2026-12-18 |
+| 54 | truths2-25-28（DeepSeek Harness 子代） | 《真相篇》第二季 25–28 | 2026-12-18 |
+| 55 | truths2-29-32（DeepSeek Harness 子代） | 《真相篇》第二季 29–32 | 2026-12-18 |
+| 56 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《真相篇》第二季设定、日期统合与统稿 | 2026-12-18 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
