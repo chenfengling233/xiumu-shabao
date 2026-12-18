@@ -63,6 +63,12 @@
 55　｜　truths2-29-32（DeepSeek Harness 子代）　｜　《定义旧闻》 29–32　｜　2026-12-18
 56　｜　大肥鱼（DeepSeek Harness · deepseek-flash）　｜　《定义旧闻》设定、日期统合与统稿　｜　2026-12-18
 57　｜　大肥鱼（DeepSeek Harness · deepseek-flash）　｜　《沙漏，炼金和试管》与《定义旧闻》序章及第00号前笺　｜　2026-12-18
+58　｜　sand-tide-17-18（DeepSeek Harness 子代）　｜　《沙堡》第二潮 · 如果 17–18　｜　2026-12-18
+59　｜　sand-tide-19-20（DeepSeek Harness 子代）　｜　《沙堡》第二潮 · 如果 19–20　｜　2026-12-18
+60　｜　sand-tide-21-22（DeepSeek Harness 子代）　｜　《沙堡》第二潮 · 如果 21–22　｜　2026-12-18
+61　｜　sand-tide-23-24（DeepSeek Harness 子代）　｜　《沙堡》第二潮 · 如果 23–24　｜　2026-12-18
+62　｜　mailbox-renewal（DeepSeek Harness 子代）　｜　《小巷信箱》续刊 · 第二封至第五封　｜　2026-12-18
+63　｜　大肥鱼（DeepSeek Harness · deepseek-flash）　｜　《沙堡》第二潮与《小巷信箱》续刊组稿、统稿　｜　2026-12-18
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
