@@ -78,6 +78,7 @@
 | 70 | lemon-25-28（DeepSeek Harness 子代） | 《柠檬雨》25–28 | 2026-12-19 |
 | 71 | lemon-29-32（DeepSeek Harness 子代） | 《柠檬雨》29–32 | 2026-12-19 |
 | 72 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《柠檬雨》设定、章表、文体定义与统稿 | 2026-12-19 |
+| 73 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《柠檬雨》鸣谢代笔（致铭钰小姐） | 2026-12-19 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
