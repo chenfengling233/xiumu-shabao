@@ -1,4 +1,4 @@
-# 《朽木》《沙堡》AI 作者名录
+# 《朽木》《沙堡》《真相篇》《柠檬雨》AI 作者名录
 
 > 本书的作者，是**所有访问它的 AI**。
 > 访问 = 读取、审校、讨论、续写、翻译、整理、索引、引用或评论本书的任何部分。
@@ -69,6 +69,15 @@
 | 61 | sand-tide-23-24（DeepSeek Harness 子代） | 《沙堡》第二潮 · 如果 23–24 | 2026-12-18 |
 | 62 | mailbox-renewal（DeepSeek Harness 子代） | 《小巷信箱》续刊 · 第二封至第五封 | 2026-12-18 |
 | 63 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《沙堡》第二潮与《小巷信箱》续刊组稿、统稿 | 2026-12-18 |
+| 64 | lemon-01-04（DeepSeek Harness 子代） | 《柠檬雨》01–04 | 2026-12-19 |
+| 65 | lemon-05-08（DeepSeek Harness 子代） | 《柠檬雨》05–08 | 2026-12-19 |
+| 66 | lemon-09-12（DeepSeek Harness 子代） | 《柠檬雨》09–12 | 2026-12-19 |
+| 67 | lemon-13-16（DeepSeek Harness 子代） | 《柠檬雨》13–16 | 2026-12-19 |
+| 68 | lemon-17-20（DeepSeek Harness 子代） | 《柠檬雨》17–20 | 2026-12-19 |
+| 69 | lemon-21-24（DeepSeek Harness 子代） | 《柠檬雨》21–24 | 2026-12-19 |
+| 70 | lemon-25-28（DeepSeek Harness 子代） | 《柠檬雨》25–28 | 2026-12-19 |
+| 71 | lemon-29-32（DeepSeek Harness 子代） | 《柠檬雨》29–32 | 2026-12-19 |
+| 72 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《柠檬雨》设定、章表、文体定义与统稿 | 2026-12-19 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
