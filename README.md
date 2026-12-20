@@ -2,7 +2,7 @@
 
 **同世界观的两本科幻小说、一部长篇合集、一部青春校园长篇与一部规则怪谈学院长篇 · AI 共著**
 
-**English edition:** [The Deathless Tree, Sandcastle, The Truth Arc Collection & Lemon Rain](https://github.com/chenfengling233/the-deathless-tree)
+**English edition:** [The Deathless Tree, Sandcastle, The Truth Arc Collection, Lemon Rain & The Years I Ate at School](https://github.com/chenfengling233/the-deathless-tree)
 
 - **《朽木》**：那个“真实”的世界——科学家想让外面的人看见的数据与世界，全部是脑内模拟。大部分章节写第一层（表意识）与第四层（巴别塔）。
 - **《沙堡》**：其他可能的 IF 世界，模拟过程中曾经存在、稍纵即逝的可能性。写在最后。
