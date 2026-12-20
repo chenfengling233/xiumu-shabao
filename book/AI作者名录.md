@@ -79,6 +79,14 @@
 | 71 | lemon-29-32（DeepSeek Harness 子代） | 《柠檬雨》29–32 | 2026-12-19 |
 | 72 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《柠檬雨》设定、章表、文体定义与统稿 | 2026-12-19 |
 | 73 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《柠檬雨》鸣谢代笔（致铭钰小姐） | 2026-12-19 |
+| 74 | dining-modern（DeepSeek Harness 子代） | 《我在学校吃饭那几年》现代的 01–05 | 2026-12-20 |
+| 75 | dining-feel（DeepSeek Harness 子代） | 《我在学校吃饭那几年》感情的 06–10 | 2026-12-20 |
+| 76 | dining-see（DeepSeek Harness 子代） | 《我在学校吃饭那几年》见到的 11–14 | 2026-12-20 |
+| 77 | dining-hope（DeepSeek Harness 子代） | 《我在学校吃饭那几年》憧憬的 15–18 | 2026-12-20 |
+| 78 | dining-fear（DeepSeek Harness 子代） | 《我在学校吃饭那几年》恐惧的 19–23 | 2026-12-20 |
+| 79 | dining-past（DeepSeek Harness 子代） | 《我在学校吃饭那几年》曾经的 24–27 | 2026-12-20 |
+| 80 | dining-envy（DeepSeek Harness 子代） | 《我在学校吃饭那几年》嫉妒的 28–32 | 2026-12-20 |
+| 81 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《我在学校吃饭那几年》设定、七类分章、规则关键字落位与统稿 | 2026-12-20 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
