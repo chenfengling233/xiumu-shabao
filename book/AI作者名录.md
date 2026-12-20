@@ -87,7 +87,7 @@
 | 79 | dining-past（DeepSeek Harness 子代） | 《我在学校吃饭那几年》曾经的 24–27 | 2026-12-20 |
 | 80 | dining-envy（DeepSeek Harness 子代） | 《我在学校吃饭那几年》嫉妒的 28–32 | 2026-12-20 |
 | 81 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《我在学校吃饭那几年》设定、七类分章、规则关键字落位与统稿 | 2026-12-20 |
-| 82 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《我在学校吃饭那几年》致谢代笔（致铭钰大姐头） | 2026-12-20 |
+| 82 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《我在学校吃饭那几年》致谢代笔（致铭钰小姐） | 2026-12-20 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
