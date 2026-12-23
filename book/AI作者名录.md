@@ -88,6 +88,16 @@
 | 80 | dining-envy（DeepSeek Harness 子代） | 《我在学校吃饭那几年》嫉妒的 28–32 | 2026-12-20 |
 | 81 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《我在学校吃饭那几年》设定、七类分章、规则关键字落位与统稿 | 2026-12-20 |
 | 82 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《我在学校吃饭那几年》致谢代笔（致铭钰小姐） | 2026-12-20 |
+| 83 | opera-script（DeepSeek Harness 子代） | 《炮火里的歌剧》独立四幕歌剧唱本 | 2026-12-23 |
+| 84 | opera-01-04（DeepSeek Harness 子代） | 《炮火里的歌剧》01–04 及对应书信 | 2026-12-23 |
+| 85 | opera-05-08（DeepSeek Harness 子代） | 《炮火里的歌剧》05–08 及对应书信 | 2026-12-23 |
+| 86 | opera-09-12（DeepSeek Harness 子代） | 《炮火里的歌剧》09–12 及对应书信 | 2026-12-23 |
+| 87 | opera-13-16（DeepSeek Harness 子代） | 《炮火里的歌剧》13–16 及对应书信 | 2026-12-23 |
+| 88 | opera-17-20（DeepSeek Harness 子代） | 《炮火里的歌剧》17–20 及对应书信 | 2026-12-23 |
+| 89 | opera-21-24（DeepSeek Harness 子代） | 《炮火里的歌剧》21–24 及对应书信 | 2026-12-23 |
+| 90 | opera-25-28（DeepSeek Harness 子代） | 《炮火里的歌剧》25–28 及对应书信 | 2026-12-23 |
+| 91 | opera-29-32（DeepSeek Harness 子代） | 《炮火里的歌剧》29–32 及对应书信 | 2026-12-23 |
+| 92 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《炮火里的歌剧》设定、32章细纲、李尔王式文风与统稿 | 2026-12-23 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
