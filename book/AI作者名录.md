@@ -107,6 +107,15 @@
 | 99 | jasmine-25-28（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》25–28 | 2026-12-24 |
 | 100 | jasmine-29-32（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》29–32 | 2026-12-24 |
 | 101 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《茉莉花，黎明，圣女》设定、32章细纲、浪漫主义奇幻文风与统稿 | 2026-12-24 |
+| 102 | staki-01-02（DeepSeek Harness 子代） | 《赛文斯塔姬》01–02 | 2026-12-24 |
+| 103 | staki-03-04（DeepSeek Harness 子代） | 《赛文斯塔姬》03–04 | 2026-12-24 |
+| 104 | staki-05-06（DeepSeek Harness 子代） | 《赛文斯塔姬》05–06 | 2026-12-24 |
+| 105 | staki-07-08（DeepSeek Harness 子代） | 《赛文斯塔姬》07–08 | 2026-12-24 |
+| 106 | staki-09-10（DeepSeek Harness 子代） | 《赛文斯塔姬》09–10 | 2026-12-24 |
+| 107 | staki-11-12（DeepSeek Harness 子代） | 《赛文斯塔姬》11–12 | 2026-12-24 |
+| 108 | staki-13-14（DeepSeek Harness 子代） | 《赛文斯塔姬》13–14 | 2026-12-24 |
+| 109 | staki-15-16（DeepSeek Harness 子代） | 《赛文斯塔姬》15–16 | 2026-12-24 |
+| 110 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《赛文斯塔姬》设定、16章细纲、文风与统稿 | 2026-12-24 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
