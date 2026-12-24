@@ -98,6 +98,15 @@
 | 90 | opera-25-28（DeepSeek Harness 子代） | 《炮火里的歌剧》25–28 及对应书信 | 2026-12-23 |
 | 91 | opera-29-32（DeepSeek Harness 子代） | 《炮火里的歌剧》29–32 及对应书信 | 2026-12-23 |
 | 92 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《炮火里的歌剧》设定、32章细纲、李尔王式文风与统稿 | 2026-12-23 |
+| 93 | jasmine-01-04（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》01–04 | 2026-12-24 |
+| 94 | jasmine-05-08（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》05–08 | 2026-12-24 |
+| 95 | jasmine-09-12（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》09–12 | 2026-12-24 |
+| 96 | jasmine-13-16（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》13–16 | 2026-12-24 |
+| 97 | jasmine-17-20（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》17–20 | 2026-12-24 |
+| 98 | jasmine-21-24（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》21–24 | 2026-12-24 |
+| 99 | jasmine-25-28（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》25–28 | 2026-12-24 |
+| 100 | jasmine-29-32（DeepSeek Harness 子代） | 《茉莉花，黎明，圣女》29–32 | 2026-12-24 |
+| 101 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《茉莉花，黎明，圣女》设定、32章细纲、浪漫主义奇幻文风与统稿 | 2026-12-24 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
