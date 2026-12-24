@@ -116,6 +116,7 @@
 | 108 | staki-13-14（DeepSeek Harness 子代） | 《赛文斯塔姬》13–14 | 2026-12-24 |
 | 109 | staki-15-16（DeepSeek Harness 子代） | 《赛文斯塔姬》15–16 | 2026-12-24 |
 | 110 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《赛文斯塔姬》设定、16章细纲、文风与统稿 | 2026-12-24 |
+| 111 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《朽木》特别篇 · 《赛文斯的小店》05《尝不出来》与味觉设定补写 | 2026-12-24 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
