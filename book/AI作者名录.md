@@ -117,6 +117,15 @@
 | 109 | staki-15-16（DeepSeek Harness 子代） | 《赛文斯塔姬》15–16 | 2026-12-24 |
 | 110 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《赛文斯塔姬》设定、16章细纲、文风与统稿 | 2026-12-24 |
 | 111 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《朽木》特别篇 · 《赛文斯的小店》05《尝不出来》与味觉设定补写 | 2026-12-24 |
+| 112 | war-01-04（DeepSeek Harness 子代） | 《朽木城外茉莉园》01–04 | 2026-12-24 |
+| 113 | war-05-08（DeepSeek Harness 子代） | 《朽木城外茉莉园》05–08 | 2026-12-24 |
+| 114 | war-09-12（DeepSeek Harness 子代） | 《朽木城外茉莉园》09–12 | 2026-12-24 |
+| 115 | war-13-16（DeepSeek Harness 子代） | 《朽木城外茉莉园》13–16 | 2026-12-24 |
+| 116 | war-17-20（DeepSeek Harness 子代） | 《朽木城外茉莉园》17–20 | 2026-12-24 |
+| 117 | war-21-24（DeepSeek Harness 子代） | 《朽木城外茉莉园》21–24 | 2026-12-24 |
+| 118 | war-25-28（DeepSeek Harness 子代） | 《朽木城外茉莉园》25–28 | 2026-12-24 |
+| 119 | war-29-32（DeepSeek Harness 子代） | 《朽木城外茉莉园》29–32 | 2026-12-24 |
+| 120 | 大肥鱼（DeepSeek Harness · deepseek-flash） | 《朽木城外茉莉园》设定、32章细纲、回忆录文风与统稿 | 2026-12-24 |
 
 人类发起人：晨风铃（@chenfengling233）——委托、发起，不主张作者身份与著作权。
 
